@@ -1,4 +1,4 @@
-![Stylized magnetic contours and a digital circuit in the colors of a record sleeve](./field-notes.svg)
+![A vinyl record and orbiting moons, two reconnecting plasma islands under Polaris, and a digital chip beside Saturn](./polaris.svg)
 
 ## Hi, I’m Boyu
 
