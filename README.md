@@ -1,4 +1,4 @@
-![A spinning record, magnetic reconnection and a digital chip beneath Polaris, with orbiting moons and a passing satellite](./polaris-v2.svg)
+![Planets orbit a spinning record as magnetic field lines reconnect beneath Polaris. A tiny traveler chases a star below the digital chip.](./polaris-v3.svg)
 
 ## Hi, I’m Boyu
 
