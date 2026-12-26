@@ -2,12 +2,12 @@
 
 ## Hi, I’m Boyu
 
-I study magnetic reconnection in plasmas. One question I keep coming back to is **where does the plasma light up as the magnetic field changes?**
+I completed my master’s degree at the **University of Tokyo**, where I studied fusion plasmas. My research focused on reconstructing two-dimensional maps of soft X-ray (SXR) emission during magnetic reconnection.
 
-I write MATLAB code to reconstruct soft X-ray emission from several camera views and draw magnetic flux surfaces from probe measurements. Putting the images on the same axes is the easy part. Making sure the clocks, coordinates and calibrations agree is where much of the work happens.
+I now work as a **digital IC engineer**. I use GitHub to share personal projects, from small apps that simplify everyday tasks to experiments in open-source chip design.
 
-### Beyond the lab
+### For lab members
 
-I like building small apps that take a repetitive task off my hands. I’m also exploring open-source digital chip design, especially how a few lines of logic turn into a circuit.
+The **SXR reconstruction** and **magnetic flux surface plotting** tools both build on code developed by earlier members of our lab.
 
-*The drawing above is a sketch, made with curves and circuit traces. It contains no experimental data.*
+For access, please send me your GitHub username through our usual lab channels and let me know which tool you need. I’ll invite you to the relevant private repository.
