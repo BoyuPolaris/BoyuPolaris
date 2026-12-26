@@ -1,4 +1,4 @@
-![A vinyl record and orbiting moons, two reconnecting plasma islands under Polaris, and a digital chip beside Saturn](./polaris.svg)
+![A spinning record, magnetic reconnection and a digital chip beneath Polaris, with orbiting moons and a passing satellite](./polaris-v2.svg)
 
 ## Hi, I’m Boyu
 
